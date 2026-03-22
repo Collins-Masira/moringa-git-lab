@@ -1,0 +1,4 @@
+Name: Collins Masira Ondieki
+Email: collinsmasiraondieki@gmail.com
+Course: Moringa Software Engineering
+Goal: Become a Full Stack Engineer
